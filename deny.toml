@@ -15,10 +15,6 @@ targets = ["x86_64-pc-windows-msvc", "x86_64-unknown-linux-gnu"]
 unmaintained = "all"
 unsound = "all"
 ignore = [
-    # proc-macro-error is unmaintained. It comes in only on Linux, through Tauri's GTK stack
-    # (gtk → glib-macros), and only as a proc-macro run at compile time: not on Windows, the
-    # only platform TunnelHop ships for. Revisit if a Linux build ever ships.
-    { id = "RUSTSEC-2024-0370", reason = "Linux-only, compile-time, via Tauri's GTK stack; not in the Windows build" },
     # zvariant, zbus_names and zvariant_derive (zbus's D-Bus serialisation) are unmaintained,
     # with no safe upgrade. They come in only on Linux, through zbus 5, which
     # tauri-plugin-notification (via notify-rust) and tauri-plugin-single-instance use for
