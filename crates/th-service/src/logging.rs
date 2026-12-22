@@ -5,7 +5,7 @@ use std::fs::{self, File, OpenOptions};
 use std::io::{self, Write};
 use std::path::{Path, PathBuf};
 use std::sync::Mutex;
-use std::time::SystemTime;
+use std::time::{SystemTime, UNIX_EPOCH};
 
 use log::{LevelFilter, Log, Metadata, Record};
 
@@ -30,7 +30,7 @@ impl Log for Logger {
     fn log(&self, record: &Record<'_>) {
         let line = format!(
             "{} {:<5} {}\n",
-            humantime::format_rfc3339_seconds(SystemTime::now()),
+            rfc3339_seconds(SystemTime::now()),
             record.level(),
             record.args()
         );
@@ -102,11 +102,65 @@ pub fn to_stderr() {
     install(Sink::Stderr);
 }
 
+/// `time` as UTC to the second, `2026-12-22T14:04:05Z`: the log's timestamp format. Written
+/// here, from the days-to-civil-date algorithm, so the log needs no crate for one line.
+fn rfc3339_seconds(time: SystemTime) -> String {
+    let secs = match time.duration_since(UNIX_EPOCH) {
+        Ok(after) => i64::try_from(after.as_secs()).unwrap_or(i64::MAX / 2),
+        Err(before) => -i64::try_from(before.duration().as_secs()).unwrap_or(i64::MAX / 2),
+    };
+    let days = secs.div_euclid(86_400);
+    let rest = secs.rem_euclid(86_400);
+    // Civil date from days since 1970-01-01, in 400-year eras starting 0000-03-01.
+    let z = days + 719_468;
+    let era = z.div_euclid(146_097);
+    let day_of_era = z.rem_euclid(146_097);
+    let year_of_era =
+        (day_of_era - day_of_era / 1_460 + day_of_era / 36_524 - day_of_era / 146_096) / 365;
+    let day_of_year = day_of_era - (365 * year_of_era + year_of_era / 4 - year_of_era / 100);
+    let month_from_march = (5 * day_of_year + 2) / 153;
+    let day = day_of_year - (153 * month_from_march + 2) / 5 + 1;
+    let month = if month_from_march < 10 {
+        month_from_march + 3
+    } else {
+        month_from_march - 9
+    };
+    let year = year_of_era + era * 400 + i64::from(month <= 2);
+    format!(
+        "{year:04}-{month:02}-{day:02}T{:02}:{:02}:{:02}Z",
+        rest / 3_600,
+        rest % 3_600 / 60,
+        rest % 60
+    )
+}
+
 #[cfg(test)]
 mod tests {
     use log::Level;
 
     use super::*;
+
+    fn at(secs: u64) -> String {
+        rfc3339_seconds(UNIX_EPOCH + std::time::Duration::from_secs(secs))
+    }
+
+    #[test]
+    fn the_timestamp_is_rfc3339_in_utc_to_the_second() {
+        assert_eq!(at(0), "1970-01-01T00:00:00Z");
+        assert_eq!(at(951_782_400 + 86_399), "2000-02-29T23:59:59Z"); // a leap day, century rule
+        assert_eq!(at(1_782_137_045), "2026-06-22T14:04:05Z");
+        assert_eq!(at(4_107_542_400), "2100-03-01T00:00:00Z"); // 2100 is not a leap year
+        assert_eq!(at(1_798_761_599), "2026-12-31T23:59:59Z");
+        assert_eq!(at(1_798_761_600), "2027-01-01T00:00:00Z");
+        // The same text the humantime call this replaces produced for a time with fractions.
+        let with_nanos = UNIX_EPOCH + std::time::Duration::new(1_782_137_045, 999_999_999);
+        assert_eq!(rfc3339_seconds(with_nanos), "2026-06-22T14:04:05Z");
+        // Before the epoch still gives a date rather than panicking.
+        assert_eq!(
+            rfc3339_seconds(UNIX_EPOCH - std::time::Duration::from_secs(1)),
+            "1969-12-31T23:59:59Z"
+        );
+    }
 
     fn file_logger(dir: &Path) -> Logger {
         let path = dir.join("service.log");
