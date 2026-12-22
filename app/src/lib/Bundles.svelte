@@ -1,8 +1,8 @@
 <script lang="ts">
   // The installed bundles (SPEC §3.5): which one is in use, switch to another, export one,
   // delete one.
-  import { t, tn } from "$lib/i18n";
-  import type { Bundle, BundleList } from "$lib/ipc";
+  import { t, tn } from "#lib/i18n";
+  import type { Bundle, BundleList } from "#lib/ipc";
 
   let {
     list,

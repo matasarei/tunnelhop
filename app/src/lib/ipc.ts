@@ -1,7 +1,7 @@
 // The app's commands, typed. Everything the window does goes through here to the Rust side,
 // which talks to the service; the shapes mirror th-core's `ipc` types.
 import { invoke } from "@tauri-apps/api/core";
-import { t } from "$lib/i18n";
+import { t } from "#lib/i18n";
 
 export type Protocol = "wireguard" | "openvpn";
 
