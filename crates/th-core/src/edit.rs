@@ -204,12 +204,11 @@ pub fn from_config_zip_with(
     let archive = ZipArchive::new(Cursor::new(zip_bytes)).ok()?;
     // A manifest anywhere means a bundle was meant (zipped one folder too deep, say): the
     // import's own errors describe that better than "only config files" would.
-    if archive
-        .file_names()
-        .any(|name| base_name(name).eq_ignore_ascii_case(MANIFEST_FILE))
-        || !archive
-            .file_names()
-            .any(|name| protocol_of(base_name(name)).is_some())
+    // zip 9 reports a name it cannot decode as an error; such an entry is neither a manifest
+    // nor a config file, so it is skipped here (the strict entry checks run in `read_entries`).
+    let names = || archive.file_names().filter_map(|name| name.ok());
+    if names().any(|name| base_name(&name).eq_ignore_ascii_case(MANIFEST_FILE))
+        || !names().any(|name| protocol_of(base_name(&name)).is_some())
     {
         return None;
     }

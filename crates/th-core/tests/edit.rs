@@ -516,7 +516,10 @@ fn entries_of(zip_bytes: &[u8], password: Option<&str>) -> BTreeMap<String, Vec<
         };
         let mut content = Vec::new();
         entry.read_to_end(&mut content).unwrap();
-        entries.insert(entry.name().to_string(), content);
+        entries.insert(
+            entry.name().expect("entry name decodes").to_string(),
+            content,
+        );
     }
     entries
 }
