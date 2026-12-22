@@ -2,8 +2,8 @@
   // Why a server is unavailable: its protocol's program is missing or too old on this PC, which
   // one TunnelHop needs, and where it comes from. The app opens no links itself, so the address
   // is shown to copy.
-  import { sentences, t, type Key } from "$lib/i18n";
-  import { protocolName, runtimeName, type Availability, type Protocol } from "$lib/ipc";
+  import { sentences, t, type Key } from "#lib/i18n";
+  import { protocolName, runtimeName, type Availability, type Protocol } from "#lib/ipc";
 
   let {
     protocol,

@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import { sentences, setLanguage, t, tn } from "$lib/i18n";
-import { runtimeProblem, type Report } from "$lib/ipc";
+import { sentences, setLanguage, t, tn } from "#lib/i18n";
+import { runtimeProblem, type Report } from "#lib/ipc";
 
 // `setLanguage` marks the page's language; the tests run without a page.
 beforeEach(() => {
