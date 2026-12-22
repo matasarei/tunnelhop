@@ -9,11 +9,22 @@ targets = ["x86_64-pc-windows-msvc", "x86_64-unknown-linux-gnu"]
 # Any RustSec advisory against a crate in Cargo.lock fails the check, unmaintained and unsound
 # ones included. An advisory that doesn't apply to how TunnelHop uses the crate is listed in
 # `ignore` with its id and the reason, never silenced wholesale.
+# cargo-deny 0.22's default reports unmaintained crates only when they are workspace members;
+# "all" keeps the rule above for indirect dependencies too.
+unmaintained = "all"
 ignore = [
     # proc-macro-error is unmaintained. It comes in only on Linux, through Tauri's GTK stack
     # (gtk → glib-macros), and only as a proc-macro run at compile time: not on Windows, the
     # only platform TunnelHop ships for. Revisit if a Linux build ever ships.
     { id = "RUSTSEC-2024-0370", reason = "Linux-only, compile-time, via Tauri's GTK stack; not in the Windows build" },
+    # zvariant, zbus_names and zvariant_derive (zbus's D-Bus serialisation) are unmaintained,
+    # with no safe upgrade. They come in only on Linux, through zbus 5, which
+    # tauri-plugin-notification (via notify-rust) and tauri-plugin-single-instance use for
+    # D-Bus: not on Windows, the only platform TunnelHop ships for. Revisit if a Linux build
+    # ever ships, or when zbus moves to a maintained replacement.
+    { id = "RUSTSEC-2026-0370", reason = "zvariant: unmaintained, no safe upgrade; Linux-only, via zbus (tauri-plugin-notification, tauri-plugin-single-instance); not in the Windows build" },
+    { id = "RUSTSEC-2026-0371", reason = "zbus_names: unmaintained, no safe upgrade; Linux-only, via zbus (tauri-plugin-notification, tauri-plugin-single-instance); not in the Windows build" },
+    { id = "RUSTSEC-2026-0372", reason = "zvariant_derive: unmaintained, no safe upgrade; Linux-only, via zbus (tauri-plugin-notification, tauri-plugin-single-instance); not in the Windows build" },
 ]
 
 [licenses]
