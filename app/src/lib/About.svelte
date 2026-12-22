@@ -3,7 +3,7 @@
   // lives on GitHub. As in the runtime help, the app opens no links itself (SPEC §5): each
   // address is shown to copy.
   import { getVersion } from "@tauri-apps/api/app";
-  import { t, type Key } from "$lib/i18n";
+  import { t, type Key } from "#lib/i18n";
 
   let { onclose }: { onclose: () => void } = $props();
 

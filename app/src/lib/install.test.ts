@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { afterInstall } from "$lib/install";
-import type { Report } from "$lib/ipc";
+import { afterInstall } from "#lib/install";
+import type { Report } from "#lib/ipc";
 
 function report(state: Report["state"], bundleId: string | null): Report {
   return {

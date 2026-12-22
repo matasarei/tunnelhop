@@ -2,8 +2,8 @@
   // Export a bundle to a file (SPEC §3.6): with its OpenVPN sign-ins or without, and protected
   // by a password, which is offered and recommended but not required. The file holds the
   // servers' private keys, so the dialog says so before anything is written.
-  import { t } from "$lib/i18n";
-  import { exportBundle, type Bundle } from "$lib/ipc";
+  import { t } from "#lib/i18n";
+  import { exportBundle, type Bundle } from "#lib/ipc";
 
   let {
     bundle,

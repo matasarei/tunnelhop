@@ -2,8 +2,8 @@
   // The username and password for a bundle's OpenVPN servers (SPEC §3.4): asked once for all
   // of them after an import, or for one server from the list. The password leaves this dialog
   // only towards the service, which seals it; the field is emptied as soon as it is sent.
-  import { t, tn } from "$lib/i18n";
-  import { setCredentials, type Bundle, type Profile } from "$lib/ipc";
+  import { t, tn } from "#lib/i18n";
+  import { setCredentials, type Bundle, type Profile } from "#lib/ipc";
 
   let {
     bundle,

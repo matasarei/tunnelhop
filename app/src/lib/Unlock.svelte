@@ -1,7 +1,7 @@
 <script lang="ts">
   // The password of a protected bundle, asked when an import needs it. It goes with the file
   // to the service and is not kept here.
-  import { t } from "$lib/i18n";
+  import { t } from "#lib/i18n";
 
   let {
     name,

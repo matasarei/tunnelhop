@@ -1,8 +1,8 @@
 <script lang="ts">
   // The active bundle's servers: connect to one, remove one, and see which cannot be used yet
   // (waiting for credentials, or a runtime that is missing or too old) and why.
-  import { t } from "$lib/i18n";
-  import { protocolName, runtimeProblem, type Profile, type Report } from "$lib/ipc";
+  import { t } from "#lib/i18n";
+  import { protocolName, runtimeProblem, type Profile, type Report } from "#lib/ipc";
 
   let {
     report,

@@ -1,6 +1,6 @@
 // What the window does with a bundle that was just installed: an import, or a new bundle made
 // of config files.
-import type { Report } from "$lib/ipc";
+import type { Report } from "#lib/ipc";
 
 /** Already the bundle in use; switch to it now; or offer the switch and leave it to the user. */
 export type AfterInstall = "in_use" | "switch" | "offer";
