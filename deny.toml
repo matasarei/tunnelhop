@@ -9,8 +9,9 @@ targets = ["x86_64-pc-windows-msvc", "x86_64-unknown-linux-gnu"]
 # Any RustSec advisory against a crate in Cargo.lock fails the check, unmaintained and unsound
 # ones included. An advisory that doesn't apply to how TunnelHop uses the crate is listed in
 # `ignore` with its id and the reason, never silenced wholesale.
-# cargo-deny 0.22's default reports unmaintained crates only when they are workspace members;
-# "all" keeps the rule above for indirect dependencies too.
+# cargo-deny 0.22's default (`workspace`) reports unmaintained crates only when they are
+# workspace members or their direct dependencies; "all" keeps the rule above for indirect
+# dependencies too.
 unmaintained = "all"
 ignore = [
     # proc-macro-error is unmaintained. It comes in only on Linux, through Tauri's GTK stack
