@@ -976,8 +976,9 @@ Still open:
   README screenshot (PRs #38, #42). v0.9.0 was released, and the repository went public.
 - **2026-10-12:** step 42, the install folder locked to administrators, landed on
   `fix/install-folder-acl` and was checked in `th-test`.
-- **2026-12-25:** v0.9.2 was tagged but not published: testing it found step 43, the uninstaller
-  that left the service behind, which landed on `fix/uninstaller-blocked-helper`.
+- **2026-12-25:** testing the v0.9.2 draft found step 43, the uninstaller that left the service
+  behind. It merged (PR #60), the unpublished draft and its tag were replaced, and v0.9.2 was
+  released.
 - **Next:** the installer and runtime follow-ups: `net stop` failures, runtimes found but
   unusable, late runtimes' leftover tunnels, leftover tunnel services after uninstall, and the
   sign-in after an add. Then the small import ones (macOS leftovers in a zip, long file names,
