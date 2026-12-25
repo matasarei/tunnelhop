@@ -94,6 +94,16 @@ Program Files upgraded by the new installer. All as expected. A standard user (i
 Log Users, so that a scheduled task can run as them) could create files and replace the exe in
 a control folder under `C:\`, but neither in the installed one.
 
+**2026-12-25, plan step 43:** in `th-test`, with a code integrity policy denying `nsExec.dll` by
+hash, the way Smart App Control can. The 0.9.2 build left the service running and removed the
+app. The fixed one, under the same policy: an upgrade from 0.9.2 while connected, an uninstall
+while connected, and an install into `C:\TunnelHop` with its uninstall, all as the rows above.
+Commands that cannot start were made with an Image File Execution Options `Debugger` naming a
+missing file. For `th-service.exe`, while connected: the warning, exit code 2, every file, the
+tunnel and the block still there, and a second uninstall was clean. For `icacls.exe`: nothing
+installed, exit code 2. `uninstall.exe` copies itself and returns 0 at once; for its real exit code
+run a copy of it with `/S _?=C:\Program Files\TunnelHop`.
+
 **Not checked in the 2026-10-10 run:** the installer's interactive pages (everything ran with `/S`),
 launching the app from the Start menu (it was started by a scheduled task with a limited token,
 DEVELOPMENT.md §5), and an upgrade from an older *version* (the same version was installed over

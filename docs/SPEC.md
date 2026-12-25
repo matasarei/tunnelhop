@@ -437,7 +437,9 @@ The user's choices in the tray — auto-rotation on/off and the interval — are
   disconnect, disengage, exit.
 - **Service crash:** the kill-switch stays (fail closed); the next start reconciles WireGuard
   tunnel services and the OpenVPN job.
-- **Uninstall:** disconnect, disengage, remove the service and `%ProgramData%\TunnelHop`.
+- **Uninstall:** disconnect, disengage, remove the service and `%ProgramData%\TunnelHop`. If that
+  fails or cannot be started, the uninstaller says so and deletes nothing, so that it can be run
+  again. Only when `th-service.exe` is already gone does it remove the rest regardless.
 - **Install folder:** the service runs as LocalSystem from it, so only SYSTEM and
   Administrators may write there, whichever folder the administrator chose. Before any file
   is copied, the installer makes the folder Administrators' and replaces its permissions:
