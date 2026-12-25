@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { t } from "$lib/i18n";
+  import { t } from "#lib/i18n";
 
   // A yes/no question before something that cannot be undone, or that drops the tunnel.
   let {

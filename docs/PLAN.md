@@ -735,7 +735,19 @@ step (or per closely related pair), opened as a PR against `main`.
       The v0.9.0 release in Program Files, upgraded: the permissions were replaced, the
       service was running, and `ctl status` answered. Not checked: the failure message, as
       no folder in the lab makes `icacls` fail.
-43. [x] The lab in one command: `scripts\dev.ps1` with `status`, `start`, `stop` and `purge`
+43. [x] The uninstaller never reports success with the service left behind (SPEC §6). Found while
+    testing 0.9.2: Smart App Control blocked `nsExec.dll`, the unsigned NSIS plugin that ran
+    every command in `hooks.nsh`. The app was removed, and the service stayed.
+    - Landed: `TH_RUN` in `hooks.nsh` runs the commands with NSIS's own `ExecWait`, and gives -1
+      when one could not be started. A failed removal now stops the uninstall before any file
+      is deleted.
+    - Rulings: a console window shows while a command runs, and the commands' output is no
+      longer in the installer's log; that is the price of needing no plugin. When
+      `th-service.exe` is missing the uninstall goes on, or it could never finish. The warning's
+      text is unchanged, as it still holds.
+    - Checked in `th-test` (TESTING §3). Still open: other unsigned files can be blocked until
+      the builds are signed.
+44. [x] The lab in one command: `scripts\dev.ps1` with `status`, `start`, `stop` and `purge`
     (DEVELOPMENT.md §5), so that a break from the work gives the PC its memory and disk back
     without the lab having to be built again.
     - Landed: `stop` saves the VM, stops the servers and quits Docker Desktop. `start` creates
@@ -982,9 +994,12 @@ Still open:
   README screenshot (PRs #38, #42). v0.9.0 was released, and the repository went public.
 - **2026-10-12:** step 42, the install folder locked to administrators, landed on
   `fix/install-folder-acl` and was checked in `th-test`.
-- **2026-10-12:** step 42 merged (PR #43) and went out as v0.9.1 (PR #44). Step 43, the lab in
+- **2026-10-12:** step 42 merged (PR #43) and went out as v0.9.1 (PR #44). Step 44, the lab in
   one command, landed on `feature/dev-env-script`; its `purge` and the `start` after it are
   still to be run for real.
+- **2026-12-25:** testing the v0.9.2 draft found step 43, the uninstaller that left the service
+  behind. It merged (PR #60), the unpublished draft and its tag were replaced, and v0.9.2 was
+  released.
 - **Next:** the installer and runtime follow-ups: `net stop` failures, runtimes found but
   unusable, late runtimes' leftover tunnels, leftover tunnel services after uninstall, and the
   sign-in after an add. Then the small import ones (macOS leftovers in a zip, long file names,

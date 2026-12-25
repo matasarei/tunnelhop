@@ -16,7 +16,7 @@ Apache License 2.0 (Apache-2.0)
 
 Used by:
   - aws-lc-sys 0.45.0  https://crates.io/crates/aws-lc-sys/0.45.0
-  - constant_time_eq 0.4.2  https://crates.io/crates/constant_time_eq/0.4.2
+  - constant_time_eq 0.6.2  https://crates.io/crates/constant_time_eq/0.6.2
   - dunce 1.0.5  https://crates.io/crates/dunce/1.0.5
   - sync_wrapper 1.0.2  https://crates.io/crates/sync_wrapper/1.0.2
 
@@ -99,7 +99,7 @@ Apache License 2.0 (Apache-2.0)
 
 Used by:
   - dpi 0.1.2  https://crates.io/crates/dpi/0.1.2
-  - tao 0.37.1  https://crates.io/crates/tao/0.37.1
+  - tao 0.38.0  https://crates.io/crates/tao/0.38.0
 
 Apache License
                            Version 2.0, January 2004
@@ -928,7 +928,7 @@ THE SOFTWARE IS PROVIDED "AS IS" AND ISC DISCLAIMS ALL WARRANTIES WITH REGARD TO
 ISC License (ISC)
 
 Used by:
-  - rustls-webpki 0.103.15  https://crates.io/crates/rustls-webpki/0.103.15
+  - rustls-webpki 0.103.17  https://crates.io/crates/rustls-webpki/0.103.17
 
 Except as otherwise noted, this project is licensed under the following
 (ISC-style) terms:
@@ -979,8 +979,8 @@ Used by:
   - async-trait 0.1.92  https://crates.io/crates/async-trait/0.1.92
   - atomic-waker 1.1.2  https://crates.io/crates/atomic-waker/1.1.2
   - camino 1.2.6  https://crates.io/crates/camino/1.2.6
-  - cargo_metadata 0.19.2  https://crates.io/crates/cargo_metadata/0.19.2
-  - cargo-platform 0.1.9  https://crates.io/crates/cargo-platform/0.1.9
+  - cargo_metadata 0.23.1  https://crates.io/crates/cargo_metadata/0.23.1
+  - cargo-platform 0.3.3  https://crates.io/crates/cargo-platform/0.3.3
   - displaydoc 0.2.7  https://crates.io/crates/displaydoc/0.2.7
   - dtoa 1.0.11  https://crates.io/crates/dtoa/1.0.11
   - dyn-clone 1.0.20  https://crates.io/crates/dyn-clone/1.0.20
@@ -996,15 +996,15 @@ Used by:
   - serde_core 1.0.229  https://crates.io/crates/serde_core/1.0.229
   - serde_derive 1.0.229  https://crates.io/crates/serde_derive/1.0.229
   - serde_derive_internals 0.29.1  https://crates.io/crates/serde_derive_internals/0.29.1
-  - serde_json 1.0.151  https://crates.io/crates/serde_json/1.0.151
+  - serde_json 1.0.157  https://crates.io/crates/serde_json/1.0.157
   - serde_repr 0.1.21  https://crates.io/crates/serde_repr/0.1.21
   - serde-untagged 0.1.9  https://crates.io/crates/serde-untagged/0.1.9
-  - servo_arc 0.4.3  https://crates.io/crates/servo_arc/0.4.3
+  - servo_arc 0.5.0  https://crates.io/crates/servo_arc/0.5.0
   - syn 2.0.119  https://crates.io/crates/syn/2.0.119
   - syn 3.0.6  https://crates.io/crates/syn/3.0.6
   - thiserror 2.0.21  https://crates.io/crates/thiserror/2.0.21
   - thiserror-impl 2.0.21  https://crates.io/crates/thiserror-impl/2.0.21
-  - typed-path 0.12.3  https://crates.io/crates/typed-path/0.12.3
+  - typed-path 0.13.0  https://crates.io/crates/typed-path/0.13.0
   - typeid 1.0.3  https://crates.io/crates/typeid/1.0.3
   - unicode-ident 1.0.26  https://crates.io/crates/unicode-ident/1.0.26
   - zmij 1.0.23  https://crates.io/crates/zmij/1.0.23
@@ -1210,34 +1210,6 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - base64 0.22.1  https://crates.io/crates/base64/0.22.1
-
-The MIT License (MIT)
-
-Copyright (c) 2015 Alice Maz
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-
-Used by:
   - base64 0.23.1  https://crates.io/crates/base64/0.23.1
 
 The MIT License (MIT)
@@ -1266,8 +1238,8 @@ THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - bit-set 0.8.0  https://crates.io/crates/bit-set/0.8.0
-  - bit-vec 0.8.0  https://crates.io/crates/bit-vec/0.8.0
+  - bit-set 0.11.1  https://crates.io/crates/bit-set/0.11.1
+  - bit-vec 0.10.2  https://crates.io/crates/bit-vec/0.10.2
 
 Copyright (c) 2023 The Rust Project Developers
 
@@ -1299,7 +1271,6 @@ DEALINGS IN THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - bitflags 1.3.2  https://crates.io/crates/bitflags/1.3.2
   - bitflags 2.13.2  https://crates.io/crates/bitflags/2.13.2
   - glob 0.3.4  https://crates.io/crates/glob/0.3.4
   - log 0.4.34  https://crates.io/crates/log/0.4.34
@@ -1308,38 +1279,6 @@ Used by:
   - regex-syntax 0.8.11  https://crates.io/crates/regex-syntax/0.8.11
 
 Copyright (c) 2014 The Rust Project Developers
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-
-Used by:
-  - block-buffer 0.10.4  https://crates.io/crates/block-buffer/0.10.4
-
-Copyright (c) 2018-2019 The RustCrypto Project Developers
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -1708,7 +1647,7 @@ DEALINGS IN THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - cookie 0.18.2  https://crates.io/crates/cookie/0.18.2
+  - cookie 0.18.4  https://crates.io/crates/cookie/0.18.4
 
 Copyright (c) 2017 Sergio Benitez
 Copyright (c) 2014 Alex Crichton
@@ -1744,38 +1683,6 @@ Used by:
   - cpubits 0.1.1  https://crates.io/crates/cpubits/0.1.1
 
 Copyright (c) 2023-2026 The RustCrypto Project Developers
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-
-Used by:
-  - cpufeatures 0.2.17  https://crates.io/crates/cpufeatures/0.2.17
-
-Copyright (c) 2020-2025 The RustCrypto Project Developers
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -1868,38 +1775,6 @@ DEALINGS IN THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - crypto-common 0.1.7  https://crates.io/crates/crypto-common/0.1.7
-
-Copyright (c) 2021 RustCrypto Developers
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-
-Used by:
   - crypto-common 0.2.2  https://crates.io/crates/crypto-common/0.2.2
 
 Copyright (c) 2021-2026 RustCrypto Developers
@@ -1944,7 +1819,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 MIT License (MIT)
 
 Used by:
-  - ctutils 0.4.3  https://crates.io/crates/ctutils/0.4.3
+  - ctutils 0.4.9  https://crates.io/crates/ctutils/0.4.9
 
 Copyright (c) 2025-2026 The RustCrypto Project Developers
 
@@ -2061,39 +1936,6 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - digest 0.10.7  https://crates.io/crates/digest/0.10.7
-  - hmac 0.13.0  https://crates.io/crates/hmac/0.13.0
-
-Copyright (c) 2017 Artyom Pavlov
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-
-Used by:
   - digest 0.11.3  https://crates.io/crates/digest/0.11.3
 
 Copyright (c) 2017-2025 RustCrypto Developers
@@ -2154,7 +1996,7 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - dom_query 0.28.0  https://crates.io/crates/dom_query/0.28.0
+  - dom_query 0.30.1  https://crates.io/crates/dom_query/0.30.1
 
 MIT License
 
@@ -2388,7 +2230,7 @@ DEALINGS IN THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - form_urlencoded 1.2.2  https://crates.io/crates/form_urlencoded/1.2.2
+  - form_urlencoded 1.2.3  https://crates.io/crates/form_urlencoded/1.2.3
 
 Copyright (c) 2013-2016 The rust-url developers
 
@@ -2452,34 +2294,6 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-
-Used by:
-  - generic-array 0.14.7  https://crates.io/crates/generic-array/0.14.7
-
-The MIT License (MIT)
-
-Copyright (c) 2015 Bartłomiej Kamiński
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
 
 ================================================================================
 MIT License (MIT)
@@ -2648,9 +2462,41 @@ DEALINGS IN THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - html5ever 0.39.0  https://crates.io/crates/html5ever/0.39.0
-  - markup5ever 0.39.0  https://crates.io/crates/markup5ever/0.39.0
-  - web_atoms 0.2.6  https://crates.io/crates/web_atoms/0.2.6
+  - hmac 0.13.0  https://crates.io/crates/hmac/0.13.0
+
+Copyright (c) 2017 Artyom Pavlov
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+================================================================================
+MIT License (MIT)
+
+Used by:
+  - html5ever 0.40.1  https://crates.io/crates/html5ever/0.40.1
+  - markup5ever 0.40.0  https://crates.io/crates/markup5ever/0.40.0
+  - web_atoms 0.3.0  https://crates.io/crates/web_atoms/0.3.0
 
 Copyright (c) 2014 The html5ever Project Developers
 
@@ -2773,39 +2619,6 @@ THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - humantime 2.4.0  https://crates.io/crates/humantime/2.4.0
-
-Copyright (c) 2016 The humantime Developers
-
-Includes parts of http date with the following copyright:
-Copyright (c) 2016 Pyfisch
-
-Includes portions of musl libc with the following copyright:
-Copyright © 2005-2013 Rich Felker
-
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-
-Used by:
   - hyper 1.12.0  https://crates.io/crates/hyper/1.12.0
 
 Copyright (c) 2014-2026 Sean McArthur
@@ -2833,7 +2646,7 @@ MIT License (MIT)
 
 Used by:
   - hyper-rustls 0.27.10  https://crates.io/crates/hyper-rustls/0.27.10
-  - rustls 0.23.45  https://crates.io/crates/rustls/0.23.45
+  - rustls 0.23.49  https://crates.io/crates/rustls/0.23.49
 
 Copyright (c) 2016 Joseph Birr-Pixton <jpixton@gmail.com>
 
@@ -2891,7 +2704,7 @@ THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - ico 0.5.0  https://crates.io/crates/ico/0.5.0
+  - ico 0.6.0  https://crates.io/crates/ico/0.6.0
 
 MIT License
 
@@ -2948,7 +2761,7 @@ MIT License (MIT)
 Used by:
   - idna 1.1.0  https://crates.io/crates/idna/1.1.0
   - percent-encoding 2.3.2  https://crates.io/crates/percent-encoding/2.3.2
-  - url 2.5.8  https://crates.io/crates/url/2.5.8
+  - url 2.5.9  https://crates.io/crates/url/2.5.9
 
 Copyright (c) 2013-2025 The rust-url developers
 
@@ -3119,7 +2932,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 MIT License (MIT)
 
 Used by:
-  - json-patch 4.2.0  https://crates.io/crates/json-patch/4.2.0
+  - json-patch 5.0.0  https://crates.io/crates/json-patch/5.0.0
 
 MIT License
 
@@ -3147,7 +2960,7 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - jsonptr 0.7.1  https://crates.io/crates/jsonptr/0.7.1
+  - jsonptr 0.8.2  https://crates.io/crates/jsonptr/0.8.2
 
 MIT License
 
@@ -3358,7 +3171,7 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - mio 1.2.4  https://crates.io/crates/mio/1.2.4
+  - mio 1.2.6  https://crates.io/crates/mio/1.2.6
 
 Copyright (c) 2014 Carl Lerche and other MIO contributors
 
@@ -3384,8 +3197,8 @@ THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - muda 0.20.0  https://crates.io/crates/muda/0.20.0
-  - tray-icon 0.25.1  https://crates.io/crates/tray-icon/0.25.1
+  - muda 0.22.3  https://crates.io/crates/muda/0.22.3
+  - tray-icon 0.27.0  https://crates.io/crates/tray-icon/0.27.0
 
 MIT License
 
@@ -3560,10 +3373,10 @@ DEALINGS IN THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - phf 0.13.1  https://crates.io/crates/phf/0.13.1
-  - phf_generator 0.13.1  https://crates.io/crates/phf_generator/0.13.1
-  - phf_macros 0.13.1  https://crates.io/crates/phf_macros/0.13.1
-  - phf_shared 0.13.1  https://crates.io/crates/phf_shared/0.13.1
+  - phf 0.14.0  https://crates.io/crates/phf/0.14.0
+  - phf_generator 0.14.0  https://crates.io/crates/phf_generator/0.14.0
+  - phf_macros 0.14.0  https://crates.io/crates/phf_macros/0.14.0
+  - phf_shared 0.14.0  https://crates.io/crates/phf_shared/0.14.0
 
 The MIT License (MIT)
 
@@ -3616,7 +3429,6 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - png 0.17.16  https://crates.io/crates/png/0.17.16
   - png 0.18.1  https://crates.io/crates/png/0.18.1
 
 Copyright (c) 2015 nwin
@@ -3670,38 +3482,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-
-Used by:
-  - ppv-lite86 0.2.21  https://crates.io/crates/ppv-lite86/0.2.21
-
-Copyright (c) 2019 The CryptoCorrosion Contributors
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
 
 ================================================================================
 MIT License (MIT)
@@ -3766,9 +3546,6 @@ MIT License (MIT)
 
 Used by:
   - rand 0.10.3  https://crates.io/crates/rand/0.10.3
-  - rand 0.9.5  https://crates.io/crates/rand/0.9.5
-  - rand_chacha 0.9.0  https://crates.io/crates/rand_chacha/0.9.0
-  - rand_core 0.9.5  https://crates.io/crates/rand_core/0.9.5
 
 Copyright 2018 Developers of the Rand project
 Copyright (c) 2014 The Rust Project Developers
@@ -3887,7 +3664,35 @@ THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - rfd 0.16.0  https://crates.io/crates/rfd/0.16.0
+  - rfd 0.18.0  https://crates.io/crates/rfd/0.18.0
+
+MIT License
+
+Copyright (c) 2020 Bilal Elmoussaoui
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+MIT License (MIT)
+
+Used by:
+  - rfd 0.18.0  https://crates.io/crates/rfd/0.18.0
 
 MIT License
 
@@ -4283,40 +4088,6 @@ DEALINGS IN THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - sha2 0.10.9  https://crates.io/crates/sha2/0.10.9
-
-Copyright (c) 2006-2009 Graydon Hoare
-Copyright (c) 2009-2013 Mozilla Foundation
-Copyright (c) 2016 Artyom Pavlov
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-
-Used by:
   - simd-adler32 0.3.10  https://crates.io/crates/simd-adler32/0.3.10
 
 MIT License
@@ -4433,32 +4204,6 @@ DEALINGS IN THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - softbuffer 0.4.8  https://crates.io/crates/softbuffer/0.4.8
-
-Copyright 2022 Kirill Chibisov
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights to
-use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
-of the Software, and to permit persons to whom the Software is furnished to do
-so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
-THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-
-Used by:
   - stable_deref_trait 1.2.1  https://crates.io/crates/stable_deref_trait/1.2.1
 
 Copyright (c) 2017 Robert Grosse
@@ -4491,7 +4236,7 @@ DEALINGS IN THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - string_cache 0.9.0  https://crates.io/crates/string_cache/0.9.0
+  - string_cache 0.11.0  https://crates.io/crates/string_cache/0.11.0
 
 Copyright (c) 2012-2013 Mozilla Foundation
 
@@ -4567,12 +4312,12 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 MIT License (MIT)
 
 Used by:
-  - tauri 2.12.1  https://crates.io/crates/tauri/2.12.1
-  - tauri-codegen 2.7.1  https://crates.io/crates/tauri-codegen/2.7.1
-  - tauri-macros 2.7.1  https://crates.io/crates/tauri-macros/2.7.1
-  - tauri-runtime 2.12.1  https://crates.io/crates/tauri-runtime/2.12.1
-  - tauri-runtime-wry 2.12.1  https://crates.io/crates/tauri-runtime-wry/2.12.1
-  - tauri-utils 2.10.1  https://crates.io/crates/tauri-utils/2.10.1
+  - tauri 2.13.1  https://crates.io/crates/tauri/2.13.1
+  - tauri-codegen 2.8.1  https://crates.io/crates/tauri-codegen/2.8.1
+  - tauri-macros 2.8.1  https://crates.io/crates/tauri-macros/2.8.1
+  - tauri-runtime 2.13.1  https://crates.io/crates/tauri-runtime/2.13.1
+  - tauri-runtime-wry 2.14.0  https://crates.io/crates/tauri-runtime-wry/2.14.0
+  - tauri-utils 2.11.1  https://crates.io/crates/tauri-utils/2.11.1
 
 MIT License
 
@@ -4628,7 +4373,7 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - tauri-plugin-dialog 2.8.1  https://crates.io/crates/tauri-plugin-dialog/2.8.1
+  - tauri-plugin-dialog 2.9.0  https://crates.io/crates/tauri-plugin-dialog/2.9.0
 
 MIT License
 
@@ -4656,7 +4401,7 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - tauri-plugin-fs 2.6.0  https://crates.io/crates/tauri-plugin-fs/2.6.0
+  - tauri-plugin-fs 2.8.0  https://crates.io/crates/tauri-plugin-fs/2.8.0
 
 MIT License
 
@@ -4684,7 +4429,7 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - tauri-plugin-log 2.10.0  https://crates.io/crates/tauri-plugin-log/2.10.0
+  - tauri-plugin-log 2.10.2  https://crates.io/crates/tauri-plugin-log/2.10.2
 
 MIT License
 
@@ -4712,7 +4457,7 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - tauri-plugin-notification 2.5.1  https://crates.io/crates/tauri-plugin-notification/2.5.1
+  - tauri-plugin-notification 2.8.1  https://crates.io/crates/tauri-plugin-notification/2.8.1
 
 MIT License
 
@@ -4740,7 +4485,7 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - tauri-plugin-single-instance 2.5.2  https://crates.io/crates/tauri-plugin-single-instance/2.5.2
+  - tauri-plugin-single-instance 2.5.5  https://crates.io/crates/tauri-plugin-single-instance/2.5.5
 
 MIT License
 
@@ -4856,7 +4601,7 @@ SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - tokio 1.53.2  https://crates.io/crates/tokio/1.53.2
+  - tokio 1.55.0  https://crates.io/crates/tokio/1.55.0
   - tokio-util 0.7.19  https://crates.io/crates/tokio-util/0.7.19
 
 MIT License
@@ -5047,7 +4792,7 @@ MIT License (MIT)
 
 Used by:
   - tracing-core 0.1.36  https://crates.io/crates/tracing-core/0.1.36
-  - zip 8.6.0  https://crates.io/crates/zip/8.6.0
+  - zip 9.10.0  https://crates.io/crates/zip/9.10.0
 
 The MIT License (MIT)
 
@@ -5414,34 +5159,6 @@ MIT License
 MIT License (MIT)
 
 Used by:
-  - windows_x86_64_msvc 0.53.1  https://crates.io/crates/windows_x86_64_msvc/0.53.1
-
-MIT License
-
-    Copyright (c) Microsoft Corporation.
-
-    Permission is hereby granted, free of charge, to any person obtaining a copy
-    of this software and associated documentation files (the "Software"), to deal
-    in the Software without restriction, including without limitation the rights
-    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-    copies of the Software, and to permit persons to whom the Software is
-    furnished to do so, subject to the following conditions:
-
-    The above copyright notice and this permission notice shall be included in all
-    copies or substantial portions of the Software.
-
-    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-    SOFTWARE
-
-================================================================================
-MIT License (MIT)
-
-Used by:
   - windows-collections 0.3.2  https://crates.io/crates/windows-collections/0.3.2
 
 MIT License
@@ -5555,6 +5272,34 @@ MIT License (MIT)
 
 Used by:
   - windows-interface 0.59.3  https://crates.io/crates/windows-interface/0.59.3
+
+MIT License
+
+    Copyright (c) Microsoft Corporation.
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE
+
+================================================================================
+MIT License (MIT)
+
+Used by:
+  - windows-link 0.101.0  https://crates.io/crates/windows-link/0.101.0
 
 MIT License
 
@@ -5754,63 +5499,7 @@ MIT License
 MIT License (MIT)
 
 Used by:
-  - windows-sys 0.60.2  https://crates.io/crates/windows-sys/0.60.2
-
-MIT License
-
-    Copyright (c) Microsoft Corporation.
-
-    Permission is hereby granted, free of charge, to any person obtaining a copy
-    of this software and associated documentation files (the "Software"), to deal
-    in the Software without restriction, including without limitation the rights
-    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-    copies of the Software, and to permit persons to whom the Software is
-    furnished to do so, subject to the following conditions:
-
-    The above copyright notice and this permission notice shall be included in all
-    copies or substantial portions of the Software.
-
-    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-    SOFTWARE
-
-================================================================================
-MIT License (MIT)
-
-Used by:
   - windows-sys 0.61.2  https://crates.io/crates/windows-sys/0.61.2
-
-MIT License
-
-    Copyright (c) Microsoft Corporation.
-
-    Permission is hereby granted, free of charge, to any person obtaining a copy
-    of this software and associated documentation files (the "Software"), to deal
-    in the Software without restriction, including without limitation the rights
-    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-    copies of the Software, and to permit persons to whom the Software is
-    furnished to do so, subject to the following conditions:
-
-    The above copyright notice and this permission notice shall be included in all
-    copies or substantial portions of the Software.
-
-    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-    SOFTWARE
-
-================================================================================
-MIT License (MIT)
-
-Used by:
-  - windows-targets 0.53.5  https://crates.io/crates/windows-targets/0.53.5
 
 MIT License
 
@@ -5919,7 +5608,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 MIT License (MIT)
 
 Used by:
-  - wry 0.57.0  https://crates.io/crates/wry/0.57.0
+  - wry 0.58.2  https://crates.io/crates/wry/0.58.2
 
 MIT License
 
@@ -5942,38 +5631,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-================================================================================
-MIT License (MIT)
-
-Used by:
-  - zerocopy 0.8.60  https://crates.io/crates/zerocopy/0.8.60
-
-Copyright 2023 The Fuchsia Authors
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
 
 ================================================================================
 MIT License (MIT)
@@ -6011,7 +5668,7 @@ DEALINGS IN THE SOFTWARE.
 Mozilla Public License 2.0 (MPL-2.0)
 
 Used by:
-  - cssparser 0.37.0  https://crates.io/crates/cssparser/0.37.0
+  - cssparser 0.38.0  https://crates.io/crates/cssparser/0.38.0
   - cssparser-macros 0.7.1  https://crates.io/crates/cssparser-macros/0.7.1
 
 The source code of these MPL-2.0 components is available at the addresses above.
@@ -6777,7 +6434,7 @@ Mozilla Public License 2.0 (MPL-2.0)
 
 Used by:
   - option-ext 0.2.0  https://crates.io/crates/option-ext/0.2.0
-  - selectors 0.38.0  https://crates.io/crates/selectors/0.38.0
+  - selectors 0.41.0  https://crates.io/crates/selectors/0.41.0
 
 The source code of these MPL-2.0 components is available at the addresses above.
 
@@ -7553,10 +7210,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ================================================================================
-@tauri-apps/api 2.12.1 (Apache-2.0 OR MIT)
+@tauri-apps/api 2.13.0 (Apache-2.0 OR MIT)
 
 Used by:
-  - @tauri-apps/api 2.12.1  https://www.npmjs.com/package/@tauri-apps/api/v/2.12.1
+  - @tauri-apps/api 2.13.0  https://www.npmjs.com/package/@tauri-apps/api/v/2.13.0
 
 Apache License
                            Version 2.0, January 2004

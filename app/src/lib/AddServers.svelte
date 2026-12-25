@@ -3,8 +3,8 @@
   // under: of the bundle in use, or of a new bundle when there is none. Nothing has been read
   // yet: the files are read when the button is pressed.
   import { untrack } from "svelte";
-  import { sentences, t, tn } from "$lib/i18n";
-  import type { Bundle, ChosenFile } from "$lib/ipc";
+  import { sentences, t, tn } from "#lib/i18n";
+  import type { Bundle, ChosenFile } from "#lib/ipc";
 
   let {
     bundle,

@@ -193,6 +193,21 @@ pub fn from_config_zip(zip_bytes: &[u8]) -> Option<Result<Vec<u8>, Vec<ImportErr
     from_config_zip_with(zip_bytes, None)
 }
 
+/// Whether an archive's entry names say "bare config files": no manifest anywhere, and at least
+/// one config file. zip 9 reports a name it cannot decode as an error; such an entry is neither
+/// a manifest nor a config file, so it is skipped here (`read_entries` then checks every entry
+/// strictly).
+fn looks_like_config_zip<'a>(
+    names: impl Iterator<Item = zip::result::ZipResult<std::borrow::Cow<'a, str>>>,
+) -> bool {
+    let (mut manifest, mut config) = (false, false);
+    for name in names.filter_map(Result::ok) {
+        manifest |= base_name(&name).eq_ignore_ascii_case(MANIFEST_FILE);
+        config |= protocol_of(base_name(&name)).is_some();
+    }
+    config && !manifest
+}
+
 /// [`from_config_zip`] of an archive whose entries may be encrypted with `password`.
 pub fn from_config_zip_with(
     zip_bytes: &[u8],
@@ -204,13 +219,7 @@ pub fn from_config_zip_with(
     let archive = ZipArchive::new(Cursor::new(zip_bytes)).ok()?;
     // A manifest anywhere means a bundle was meant (zipped one folder too deep, say): the
     // import's own errors describe that better than "only config files" would.
-    if archive
-        .file_names()
-        .any(|name| base_name(name).eq_ignore_ascii_case(MANIFEST_FILE))
-        || !archive
-            .file_names()
-            .any(|name| protocol_of(base_name(name)).is_some())
-    {
+    if !looks_like_config_zip(archive.file_names()) {
         return None;
     }
     Some(
@@ -383,4 +392,79 @@ fn write_zip(
         writer.write_all(content)?;
     }
     Ok(writer.finish()?.into_inner())
+}
+
+#[cfg(test)]
+mod tests {
+    use std::borrow::Cow;
+
+    use zip::result::ZipError;
+
+    use super::*;
+
+    fn named(name: &str) -> zip::result::ZipResult<Cow<'_, str>> {
+        Ok(Cow::Borrowed(name))
+    }
+
+    #[test]
+    fn bare_config_names_are_a_config_zip() {
+        assert!(looks_like_config_zip(
+            [named("a.conf"), named("dir/b.OVPN")].into_iter()
+        ));
+        assert!(!looks_like_config_zip([named("readme.txt")].into_iter()));
+        assert!(!looks_like_config_zip(std::iter::empty()));
+    }
+
+    #[test]
+    fn a_manifest_anywhere_means_a_bundle_not_config_files() {
+        assert!(!looks_like_config_zip(
+            [named("a.conf"), named("deeper/Manifest.json")].into_iter()
+        ));
+    }
+
+    #[test]
+    fn an_undecodable_entry_name_is_skipped_not_counted() {
+        // On its own it is neither a config file nor a manifest.
+        assert!(!looks_like_config_zip(
+            [Err(ZipError::FileNotFound)].into_iter()
+        ));
+        // Beside a config file it changes nothing.
+        assert!(looks_like_config_zip(
+            [Err(ZipError::FileNotFound), named("a.conf")].into_iter()
+        ));
+        // It does not hide a manifest that decodes.
+        assert!(!looks_like_config_zip(
+            [
+                Err(ZipError::FileNotFound),
+                named("a.conf"),
+                named("manifest.json")
+            ]
+            .into_iter()
+        ));
+    }
+
+    #[test]
+    fn a_non_utf8_name_is_read_as_cp437_and_still_sniffed() {
+        // "Cura\x87ao.conf": a legacy zip tool's name, not UTF-8. The name is patched into the
+        // local and central headers after writing; the CRC covers the content only.
+        let mut writer = ZipWriter::new(Cursor::new(Vec::new()));
+        let options = SimpleFileOptions::default().compression_method(CompressionMethod::Stored);
+        writer.start_file("Curaxao.conf", options).unwrap();
+        writer
+            .write_all(b"[Interface]\nPrivateKey = x\n[Peer]\nPublicKey = y\n")
+            .unwrap();
+        let mut bytes = writer.finish().unwrap().into_inner();
+        let needle = b"Curaxao.conf";
+        let mut patched = 0;
+        for at in 0..bytes.len() - needle.len() {
+            if &bytes[at..at + needle.len()] == needle {
+                bytes[at + 4] = 0x87;
+                patched += 1;
+            }
+        }
+        assert_eq!(patched, 2, "local header and central directory");
+        let archive = ZipArchive::new(Cursor::new(bytes)).unwrap();
+        assert!(std::str::from_utf8(archive.file_names_raw().next().unwrap()).is_err());
+        assert!(looks_like_config_zip(archive.file_names()));
+    }
 }
